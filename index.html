@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+
+<body>
+
+    <body class="bg-gray-100 p-4 md:p-8">
+
+        <div class="max-w-[1440px] w-full mx-auto flex flex-col gap-6">
+
+
+
+            <div
+                class="bg-gradient-to-r from-indigo-600 to-purple-700 py-16 px-4 rounded-2xl flex flex-col justify-center items-center gap-4 text-center shadow-sm">
+                <h1 class="font-bold text-white text-3xl">DOM Amaliyotlari</h1>
+                <p class="text-white/90 text-sm">JavaScript yordamida interaktiv sahifa</p>
+                <button id="dark"
+                    class="mt-2 px-5 py-2 rounded-full bg-black/80 text-white text-sm font-medium transition">
+                    Dark Mode 🌙
+                </button>
+            </div>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+
+                <div id="card1" class="bg-white p-8 rounded-2xl shadow-sm flex flex-col items-center text-center">
+                    <h2 class="text-xl font-bold ">💗 1. Like tugmasi</h2>
+                    <p class="text-gray-500 text-sm mt-2">Like sonini o'zgartiring.</p>
+
+                    <div class="my-6 text-4xl" id="seroe">🩶</div>
+                    <span class="text-2xl font-bold mb-6" id="nol">0</span>
+
+                    <button class="px-6 py-2 bg-rose-600 text-white rounded-md text-sm font-medium" id="like">
+                        Like
+                    </button>
+                </div>
+
+
+                <div id="card2" class="bg-white p-8 rounded-2xl shadow-sm flex flex-col items-start gap-6">
+                    <h2 class="text-xl font-bold ">📖 2. Matnni ko'rsatish / yashirish</h2>
+
+                    <div id="matn"
+                        class="w-full bg-indigo-50/70 p-4 rounded-lg text-sm mt-6 mb-4 leading-relaxed">
+                        JavaScript — web-saytlarga interaktivlik qo'shish uchun ishlatiladigan dasturlash tili. DOM
+                        orqali HTML elementlarini JavaScript yordamida boshqarish mumkin.
+                    </div>
+
+                    <button id="hide" class="px-5 py-2 bg-indigo-600 text-white rounded-md text-sm font-medium">
+                        Yashirish
+                    </button>
+                </div>
+
+            </div>
+
+
+           
+            <div id="card3" class="bg-white p-8 rounded-2xl shadow-sm flex flex-col items-center text-center gap-4">
+                <h2 class="text-xl font-bold">🖼️ 3. Rasmni almashtirish</h2>
+                <p class="text-gray-500 text-sm">Tugmalar orqali rasmlarni almashtiring.</p>
+
+      
+                <img id="rasm" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbiBR2144nHPxEw6znqCCXcJXqO3S-mtYY8WW__LjRAFHCh08ad2ATBkA&s=10" alt="Rasm"
+                    class="w-full max-w-md h-64 object-cover rounded-xl my-2 shadow-sm">
+
+                
+                <p id="nomi" class="font-bold text-base">1-rasm</p>
+
+                
+                <div class="flex flex-wrap justify-center gap-3 mt-1">
+                    <button id="btn1"
+                        class="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-md text-sm font-medium transition">
+                        1-rasm
+                    </button>
+                    <button id="btn2"
+                        class="px-5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-md text-sm font-medium transition">
+                        2-rasm
+                    </button>
+                    <button id="btn3"
+                        class="px-5 py-2 bg-orange-500 hover:bg-orange-600 text-white rounded-md text-sm font-medium transition">
+                        3-rasm
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </body>
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
